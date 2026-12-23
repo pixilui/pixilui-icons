@@ -1,0 +1,13 @@
+<script module>
+  /*! PixilUI Icons. MIT. */
+  const css = "/* Animated icon by PixilUI. Drawn and animated by PixilUI. */\n.pxi-baby{stroke-width:var(--pxi-stroke,1.5);overflow:visible}.pxi-baby *{transform-box:fill-box;transform-origin:center}@media (prefers-reduced-motion:no-preference){:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-baby .f{animation:pxi-baby-f 1.05s}@keyframes pxi-baby-f{0%{animation-timing-function:cubic-bezier(.45,0,.2,1)}16%{transform:rotate(-12deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}34%{transform:rotate(11deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}52%{transform:rotate(-8deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}70%{transform:rotate(5deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}88%{transform:none}}:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-baby .c{animation:pxi-baby-c 1.05s}@keyframes pxi-baby-c{0%{animation-timing-function:cubic-bezier(.45,0,.2,1)}16%{transform:rotate(24deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}34%{transform:rotate(-24deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}52%{transform:rotate(18deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}70%{transform:rotate(-10deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}92%{transform:none}}:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-baby .m{animation:pxi-baby-m 1.05s}@keyframes pxi-baby-m{0%{animation-timing-function:cubic-bezier(.45,0,.2,1)}24%{transform:scale(1.25,1.6)}58%{transform:scale(1.25,1.6);animation-timing-function:cubic-bezier(.45,0,.2,1)}86%{transform:none}}:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-baby .e{animation:pxi-baby-e 1.05s}@keyframes pxi-baby-e{0%,36%{transform:none}42%{transform:scale(1,.1)}48%{transform:scale(1)}100%{transform:scale(1)}}}.pxi-baby .f{transform-box:view-box;transform-origin:12px 21px}.pxi-baby .c{transform-box:view-box;transform-origin:12px 4.25px}";
+  const shapes = "<g class=\"f\"><path class=\"r\" d=\"M20 10.4A2.35 2.35 0 0 1 20 15M4 10.4A2.35 2.35 0 0 0 4 15\"/><path d=\"M3.5 12.75a8.5 8.5 0 1 1 17 0a8.5 8.5 0 1 1 -17 0Z\"/><path class=\"c\" d=\"M12 4.25C10.2 4.6 10 7.2 11.9 7.4C13.2 7.5 13.6 6 12.6 5.6\"/><path class=\"e\" d=\"M8.7 12.25a0.3 0.3 0 1 1 0.6 0a0.3 0.3 0 1 1 -0.6 0ZM9 12.25L9.01 12.25M14.7 12.25a0.3 0.3 0 1 1 0.6 0a0.3 0.3 0 1 1 -0.6 0ZM15 12.25L15.01 12.25\"/><path class=\"m\" d=\"M9.75 16A3.1 3.1 0 0 0 14.25 16\"/></g>";
+</script>
+
+<script>
+  import Icon from "../lib/Icon.svelte";
+
+  let props = $props();
+</script>
+
+<Icon id="baby" {css} {shapes} {...props} />

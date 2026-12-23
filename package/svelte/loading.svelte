@@ -1,0 +1,13 @@
+<script module>
+  /*! PixilUI Icons. MIT. */
+  const css = "/* Animated icon by PixilUI. Drawn and animated by PixilUI. */\n.pxi-loading{stroke-width:var(--pxi-stroke,1.5);overflow:visible}.pxi-loading *{transform-box:fill-box;transform-origin:center}@media (prefers-reduced-motion:no-preference){:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-loading .g{animation:pxi-loading-spin .7s cubic-bezier(.3,1.35,.5,1)}@keyframes pxi-loading-spin{to{transform:rotate(1turn)}}:is([data-working],[aria-busy=true]) .pxi-loading .r{animation:pxi-loading-fade 1s linear calc(var(--i)*125ms - 1s) infinite}@keyframes pxi-loading-fade{0%{opacity:1}to{opacity:.15}}}[data-pxi-paused] .pxi-loading *{animation-play-state:paused!important}";
+  const shapes = "<g class=\"g\"><path class=\"r\" style=\"--i:0\" d=\"M12 2.75L12 6\"/><path class=\"r\" style=\"--i:1\" d=\"M18.54 5.46L16.24 7.76\"/><path class=\"r\" style=\"--i:2\" d=\"M21.25 12L18 12\"/><path class=\"r\" style=\"--i:3\" d=\"M18.54 18.54L16.24 16.24\"/><path class=\"r\" style=\"--i:4\" d=\"M12 21.25L12 18\"/><path class=\"r\" style=\"--i:5\" d=\"M5.46 18.54L7.76 16.24\"/><path class=\"r\" style=\"--i:6\" d=\"M2.75 12L6 12\"/><path class=\"r\" style=\"--i:7\" d=\"M5.46 5.46L7.76 7.76\"/></g>";
+</script>
+
+<script>
+  import Icon from "../lib/Icon.svelte";
+
+  let props = $props();
+</script>
+
+<Icon id="loading" {css} {shapes} {...props} />

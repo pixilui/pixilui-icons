@@ -1,0 +1,13 @@
+<script module>
+  /*! PixilUI Icons. MIT. */
+  const css = "/* Animated icon by PixilUI. Drawn and animated by PixilUI. */\n.pxi-self-reflection{stroke-width:var(--pxi-stroke,1.5);overflow:visible}.pxi-self-reflection *{transform-box:fill-box;transform-origin:center}@media (prefers-reduced-motion:no-preference){:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-self-reflection .s{animation:pxi-self-reflection-s 1.1s}@keyframes pxi-self-reflection-s{0%{animation-timing-function:cubic-bezier(.23,1,.32,1)}16%{transform:translateY(1.8px) scale(1.1,.8);animation-timing-function:cubic-bezier(.55,0,1,.45)}40%{transform:translateY(-2px) rotate(45deg);animation-timing-function:cubic-bezier(.23,1,.32,1)}50%{transform:translateY(-2px) rotate(50deg);animation-timing-function:cubic-bezier(.55,0,1,.45)}72%{transform:translateY(1px) rotate(90deg) scale(1.08,.88);animation-timing-function:cubic-bezier(.23,1,.32,1)}90%{transform:rotate(90deg) none}100%{transform:rotate(90deg)}}:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-self-reflection .r{animation:pxi-self-reflection-r 1.1s}@keyframes pxi-self-reflection-r{0%{animation-timing-function:cubic-bezier(.23,1,.32,1)}16%{transform:translateY(-1.6px) scale(1.1,.8);animation-timing-function:cubic-bezier(.55,0,1,.45)}40%{transform:translateY(1.2px) scale(.7);opacity:.35;animation-timing-function:cubic-bezier(.23,1,.32,1)}50%{transform:translateY(1.2px) scale(.7);opacity:.35;animation-timing-function:cubic-bezier(.55,0,1,.45)}72%{transform:translateY(-.8px) scale(1.1,.9);opacity:1;animation-timing-function:cubic-bezier(.23,1,.32,1)}90%{transform:none}}:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-self-reflection .l{animation:pxi-self-reflection-l 1.1s}@keyframes pxi-self-reflection-l{0%{animation-timing-function:cubic-bezier(.45,0,.2,1)}16%{transform:scale(.86,1);animation-timing-function:cubic-bezier(.45,0,.2,1)}44%{transform:scale(1.06,1);animation-timing-function:cubic-bezier(.45,0,.2,1)}72%{transform:scale(.94,1);animation-timing-function:cubic-bezier(.23,1,.32,1)}92%{transform:none}}}";
+  const shapes = "<path class=\"s\" d=\"M12 1.7Q13.18 5.42 16.9 6.6Q13.18 7.78 12 11.5Q10.82 7.78 7.1 6.6Q10.82 5.42 12 1.7Z\"/><path class=\"l\" d=\"M2.5 13.5H21.5\"/><path class=\"r\" d=\"M8.4 17.2C10.4 17.7 11.6 18.9 12 21.5C12.4 18.9 13.6 17.7 15.6 17.2\"/>";
+</script>
+
+<script>
+  import Icon from "../lib/Icon.svelte";
+
+  let props = $props();
+</script>
+
+<Icon id="self-reflection" {css} {shapes} {...props} />

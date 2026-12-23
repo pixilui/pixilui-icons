@@ -1,0 +1,34 @@
+name: Something is wrong with an icon
+description: It looks off, moves badly, or doesn't work in your setup.
+title: "Fix: "
+labels: ["bug"]
+body:
+  - type: input
+    id: icon
+    attributes:
+      label: Which icon?
+      placeholder: copy-check
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: A screenshot or a short recording helps most.
+    validations:
+      required: true
+  - type: dropdown
+    id: from
+    attributes:
+      label: How did you install it?
+      options:
+        - shadcn
+        - The coding agent skill
+        - The SVG file or the ZIP
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Browser and framework
+      placeholder: Safari 26, Next.js 16

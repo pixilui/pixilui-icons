@@ -1,0 +1,13 @@
+<script module>
+  /*! PixilUI Icons. MIT. */
+  const css = "/* Animated icon by PixilUI. Drawn and animated by PixilUI. */\n.pxi-hash{stroke-width:var(--pxi-stroke,1.5);overflow:visible}.pxi-hash *{transform-box:fill-box;transform-origin:center}@media (prefers-reduced-motion:no-preference){:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-hash .v{animation:pxi-hash-v .9s}@keyframes pxi-hash-v{0%{animation-timing-function:cubic-bezier(.45,0,.2,1)}24%{transform:skewX(22deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}50%{transform:skewX(-18deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}72%{transform:skewX(6deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}90%{transform:none}}:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-hash .h{animation:pxi-hash-h .9s}@keyframes pxi-hash-h{0%{animation-timing-function:cubic-bezier(.45,0,.2,1)}24%{transform:translateX(-2.6px);animation-timing-function:cubic-bezier(.45,0,.2,1)}50%{transform:translateX(2.4px);animation-timing-function:cubic-bezier(.45,0,.2,1)}72%{transform:translateX(-.8px);animation-timing-function:cubic-bezier(.45,0,.2,1)}90%{transform:none}}}.pxi-hash .v{transform-box:view-box;transform-origin:12px 12px}";
+  const shapes = "<path class=\"v\" d=\"M9.75 3.5L7.25 20.5M16.75 3.5L14.25 20.5\"/><path class=\"h\" d=\"M4 8.75H20.5M3.5 15.25H20\"/>";
+</script>
+
+<script>
+  import Icon from "../lib/Icon.svelte";
+
+  let props = $props();
+</script>
+
+<Icon id="hash" {css} {shapes} {...props} />

@@ -1,0 +1,38 @@
+/*! PixilUI Icons. MIT. */
+import { Fragment, jsx, jsxs } from "react/jsx-runtime";
+import { forwardRef } from "react";
+const css = `/* Animated icon by PixilUI. Drawn and animated by PixilUI. */
+.pxi-video{stroke-width:var(--pxi-stroke,1.5);overflow:visible}.pxi-video *{transform-box:fill-box;transform-origin:center}@media (prefers-reduced-motion:no-preference){:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-video .v{animation:pxi-video-v .9s}@keyframes pxi-video-v{0%{animation-timing-function:cubic-bezier(.45,0,.2,1)}22%{transform:translateX(-1px) rotate(-6deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}50%{transform:translateX(.9px) rotate(5deg);animation-timing-function:cubic-bezier(.45,0,.2,1)}72%{transform:translateX(-.2px) rotate(-1deg);animation-timing-function:cubic-bezier(.23,1,.32,1)}88%{transform:none}}:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-video .l{animation:pxi-video-l .9s}@keyframes pxi-video-l{0%,50%{transform:none;animation-timing-function:cubic-bezier(.23,1,.32,1)}64%{transform:scale(1.2,1.08)}84%{transform:scale(.97)}}}.pxi-video .v{transform-box:view-box;transform-origin:9px 19px}.pxi-video .l{transform-box:view-box;transform-origin:15.75px 12px}`;
+const stillCss = ".pxi[data-pxi-still] *{animation:none!important;transition:none!important}";
+const IconVideo = forwardRef(function IconVideo2({ size = 24, still = false, className, ...props }, ref) {
+  const named = props["aria-label"] != null || props["aria-labelledby"] != null;
+  return /* @__PURE__ */ jsxs(Fragment, { children: [
+    /* @__PURE__ */ jsx("style", { href: "pxi-video", precedence: "pixilui-icons", children: css }),
+    still && /* @__PURE__ */ jsx("style", { href: "pxi-still", precedence: "pixilui-icons", children: stillCss }),
+    /* @__PURE__ */ jsx(
+      "svg",
+      {
+        ref,
+        viewBox: "0 0 24 24",
+        width: size,
+        height: size,
+        fill: "none",
+        stroke: "currentColor",
+        strokeLinecap: "round",
+        strokeLinejoin: "round",
+        "aria-hidden": named ? void 0 : true,
+        role: named ? "img" : void 0,
+        ...props,
+        "data-pxi-still": still ? "" : void 0,
+        className: className ? `pxi pxi-video ${className}` : "pxi pxi-video",
+        children: /* @__PURE__ */ jsxs("g", { className: "v", children: [
+          /* @__PURE__ */ jsx("path", { d: "M2.25 9.25A4.25 4.25 0 0 1 6.5 5L11.5 5A4.25 4.25 0 0 1 15.75 9.25L15.75 14.75A4.25 4.25 0 0 1 11.5 19L6.5 19A4.25 4.25 0 0 1 2.25 14.75Z" }),
+          /* @__PURE__ */ jsx("path", { className: "l", d: "M15.75 10.74A0.6 0.6 0 0 1 16.04 10.22L19.62 8.04A1.4 1.4 0 0 1 21.75 9.24L21.75 14.76A1.4 1.4 0 0 1 19.62 15.96L16.04 13.78A0.6 0.6 0 0 1 15.75 13.26Z" })
+        ] })
+      }
+    )
+  ] });
+});
+export {
+  IconVideo
+};

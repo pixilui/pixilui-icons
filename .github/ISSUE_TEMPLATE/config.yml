@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Browse the icons
+    url: https://icons.pixilui.com
+    about: Search the whole set before you ask. The icon may be there under another word.
+  - name: Report a security problem
+    url: https://github.com/pixilui/pixilui-icons/security/advisories/new
+    about: Privately, please. SECURITY.md says what to send.
+  - name: PixilUI, the component library with taste
+    url: https://pixilui.com/?utm_source=pixilui-icons&utm_medium=github
+    about: React components for AI products, from the makers of these icons.

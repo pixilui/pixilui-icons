@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.webp binary
+
+# written from the icons: kept out of diffs and of the language bar
+package/** linguist-generated
+svg/** linguist-generated
+still/** linguist-generated
+logos/** linguist-generated
+icons.json linguist-generated
+skills/pixilui-icons/icons.json linguist-generated
+skills/pixilui-icons/scripts/** linguist-generated

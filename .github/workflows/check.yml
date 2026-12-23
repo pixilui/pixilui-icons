@@ -1,0 +1,40 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Every icon follows the drawing rules
+        run: node skills/pixilui-icons/scripts/check.mjs svg/*.svg
+      - name: The package packs, and every icon opens in React
+        run: |
+          npm pack ./package --silent
+          mkdir app && cd app && npm init -y > /dev/null
+          npm install --silent ../pixilui-icons-*.tgz react@19 react-dom@19
+          cat > open.mjs <<'EOF'
+          import { readFileSync } from "node:fs";
+          import { createElement } from "react";
+          import { renderToStaticMarkup } from "react-dom/server";
+          const icons = JSON.parse(readFileSync("node_modules/@pixilui/icons/icons.json", "utf8"));
+          for (const { id, component } of icons) {
+            const file = await import(`@pixilui/icons/react/${id}`);
+            if (!renderToStaticMarkup(createElement(file[component])).includes("<svg")) throw new Error(`${id} drew nothing`);
+          }
+          console.log(`${icons.length} icons open in React`);
+          EOF
+          node open.mjs

@@ -1,0 +1,38 @@
+/*! PixilUI Icons. MIT. */
+import { Fragment, jsx, jsxs } from "react/jsx-runtime";
+import { forwardRef } from "react";
+const css = `/* Animated icon by PixilUI. Drawn and animated by PixilUI. */
+.pxi-columns{stroke-width:var(--pxi-stroke,1.5);overflow:visible}.pxi-columns *{transform-box:fill-box;transform-origin:center}@media (prefers-reduced-motion:no-preference){:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-columns .a{animation:pxi-columns-a .9s}@keyframes pxi-columns-a{0%{animation-timing-function:cubic-bezier(.45,0,.2,1)}28%{transform:scale(1.3,1);animation-timing-function:cubic-bezier(.45,0,.2,1)}58%{transform:scale(.72,1);animation-timing-function:cubic-bezier(.45,0,.2,1)}86%{transform:scale(1.02,1);animation-timing-function:cubic-bezier(.45,0,.2,1)}}:is(:where(button,a,[role=button],[data-pxi]):is(:hover,:focus-visible),[data-pxi-play]) .pxi-columns .b{animation:pxi-columns-b .9s}@keyframes pxi-columns-b{0%{animation-timing-function:cubic-bezier(.45,0,.2,1)}28%{transform:scale(.7,1);animation-timing-function:cubic-bezier(.45,0,.2,1)}58%{transform:scale(1.28,1);animation-timing-function:cubic-bezier(.45,0,.2,1)}86%{transform:scale(.98,1);animation-timing-function:cubic-bezier(.45,0,.2,1)}}}.pxi-columns .a{transform-box:view-box;transform-origin:3px 12px}.pxi-columns .b{transform-box:view-box;transform-origin:21px 12px}`;
+const stillCss = ".pxi[data-pxi-still] *{animation:none!important;transition:none!important}";
+const IconColumns = forwardRef(function IconColumns2({ size = 24, still = false, className, ...props }, ref) {
+  const named = props["aria-label"] != null || props["aria-labelledby"] != null;
+  return /* @__PURE__ */ jsxs(Fragment, { children: [
+    /* @__PURE__ */ jsx("style", { href: "pxi-columns", precedence: "pixilui-icons", children: css }),
+    still && /* @__PURE__ */ jsx("style", { href: "pxi-still", precedence: "pixilui-icons", children: stillCss }),
+    /* @__PURE__ */ jsxs(
+      "svg",
+      {
+        ref,
+        viewBox: "0 0 24 24",
+        width: size,
+        height: size,
+        fill: "none",
+        stroke: "currentColor",
+        strokeLinecap: "round",
+        strokeLinejoin: "round",
+        "aria-hidden": named ? void 0 : true,
+        role: named ? "img" : void 0,
+        ...props,
+        "data-pxi-still": still ? "" : void 0,
+        className: className ? `pxi pxi-columns ${className}` : "pxi pxi-columns",
+        children: [
+          /* @__PURE__ */ jsx("path", { className: "a", d: "M3 6.05A2.8 2.8 0 0 1 5.8 3.25L7.95 3.25A2.8 2.8 0 0 1 10.75 6.05L10.75 17.95A2.8 2.8 0 0 1 7.95 20.75L5.8 20.75A2.8 2.8 0 0 1 3 17.95Z" }),
+          /* @__PURE__ */ jsx("path", { className: "b", d: "M13.25 6.05A2.8 2.8 0 0 1 16.05 3.25L18.2 3.25A2.8 2.8 0 0 1 21 6.05L21 17.95A2.8 2.8 0 0 1 18.2 20.75L16.05 20.75A2.8 2.8 0 0 1 13.25 17.95Z" })
+        ]
+      }
+    )
+  ] });
+});
+export {
+  IconColumns
+};

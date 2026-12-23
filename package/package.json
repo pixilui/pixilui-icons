@@ -1,0 +1,82 @@
+{
+  "name": "@pixilui/icons",
+  "version": "1.0.0",
+  "description": "Animated icons for AI products, in React, Vue, Svelte and plain SVG. They move with your app's states, in CSS alone.",
+  "keywords": [
+    "icons",
+    "animated icons",
+    "svg",
+    "react",
+    "vue",
+    "svelte",
+    "ai",
+    "agent",
+    "shadcn",
+    "css animation"
+  ],
+  "license": "MIT",
+  "author": "PixilUI",
+  "homepage": "https://icons.pixilui.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pixilui/pixilui-icons.git",
+    "directory": "package"
+  },
+  "bugs": {
+    "url": "https://github.com/pixilui/pixilui-icons/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "react",
+    "vue",
+    "svelte",
+    "svg",
+    "still",
+    "lib",
+    "types",
+    "icons.json",
+    "LOGOS.md"
+  ],
+  "exports": {
+    "./react/*": {
+      "types": "./react/*.d.ts",
+      "default": "./react/*.js"
+    },
+    "./vue/*": {
+      "types": "./vue/*.d.ts",
+      "default": "./vue/*.js"
+    },
+    "./svelte/*": {
+      "types": "./svelte/*.svelte.d.ts",
+      "svelte": "./svelte/*.svelte",
+      "default": "./svelte/*.svelte"
+    },
+    "./svg/*": "./svg/*",
+    "./still/*": "./still/*",
+    "./types/*": {
+      "types": "./types/*.d.ts"
+    },
+    "./icons.json": "./icons.json",
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "svelte": ">=5",
+    "vue": ">=3.3"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "svelte": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

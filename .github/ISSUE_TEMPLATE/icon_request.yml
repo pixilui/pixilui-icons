@@ -1,0 +1,45 @@
+name: Icon request
+description: Ask for an icon the set doesn't have.
+title: "Icon: "
+labels: ["icon request"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: What is the icon of?
+      description: One thing. "A bell with a snooze mark", not "notification settings".
+      placeholder: A watering can
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Where will you use it?
+      description: The button, menu or status it sits in, and what happens when someone presses it.
+      placeholder: On the button that waters a plant in our garden app.
+    validations:
+      required: true
+  - type: input
+    id: move
+    attributes:
+      label: What should it do when it moves?
+      description: Leave this empty if you don't mind.
+      placeholder: Tips forward and pours
+  - type: input
+    id: states
+    attributes:
+      label: Does it need states?
+      description: For example "working" while a job runs, or "done" once it has.
+      placeholder: working, done
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples
+      description: A photo or a link that shows the object. We draw our own, so don't paste another set's file.
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before you send it
+      options:
+        - label: I searched https://icons.pixilui.com and it isn't there.
+          required: true

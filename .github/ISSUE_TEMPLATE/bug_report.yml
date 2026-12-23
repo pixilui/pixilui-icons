@@ -22,6 +22,7 @@ body:
     attributes:
       label: How did you install it?
       options:
+        - "@pixilui/icons from npm"
         - shadcn
         - The coding agent skill
         - The SVG file or the ZIP

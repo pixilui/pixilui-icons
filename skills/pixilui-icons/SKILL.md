@@ -29,7 +29,7 @@ Each line gives the id, the component name, what it is, how it moves and the hoo
 
 ## 2. Install
 
-Use what the project already uses. If there is a `components.json`, shadcn is there, so add the source. In plain HTML, paste the SVG. In Vue and Svelte with Vite, save `https://icons.pixilui.com/svg/<id>.svg` in the project, import it with `?raw` and render it with `v-html` or `{@html}`. `@pixilui/icons` may not be on npm yet: use it only if `npm view @pixilui/icons` finds it.
+Use what the project already uses. If `@pixilui/icons` is in package.json, import from it. If there is a `components.json`, shadcn is there, so add the source. Otherwise install the package.
 
 | Project | Do this |
 | --- | --- |
@@ -37,7 +37,7 @@ Use what the project already uses. If there is a `components.json`, shadcn is th
 | Vue | `npm install @pixilui/icons`, then `import { IconCopyCheck } from "@pixilui/icons/vue/copy-check";` |
 | Svelte | `npm install @pixilui/icons`, then `import IconCopyCheck from "@pixilui/icons/svelte/copy-check";` |
 | shadcn | `npx shadcn@latest add https://icons.pixilui.com/r/<id>.json`, then import from `@/components/pixilui/icons/<id>` |
-| Plain HTML | Paste the contents of `https://icons.pixilui.com/svg/<id>.svg` inside the button. Never paste it into JSX or a `.vue` template: its styles are dropped |
+| Plain HTML | Put the drawing in `svg/<id>.svg`, from the package or from `https://icons.pixilui.com/pixilui-icons.zip`, inside the button. Never put it in JSX or a `.vue` template: its styles are dropped |
 
 Every icon has its own path. `@pixilui/icons/react` alone doesn't exist, so never write `import { A, B } from "@pixilui/icons/react"`.
 

@@ -38,27 +38,53 @@ https://github.com/user-attachments/assets/b9ccf632-464f-4912-b256-ae33c491bfdb
 
 ## Use one
 
-**React, with shadcn.** This puts the icon's source in your project:
-
 ```bash
-npx shadcn@latest add https://icons.pixilui.com/r/copy-check.json
+npm install @pixilui/icons
 ```
 
+**React**
+
 ```tsx
-import { IconCopyCheck } from "@/components/pixilui/icons/copy-check";
+import { IconCopyCheck } from "@pixilui/icons/react/copy-check";
 
 <button className="inline-flex items-center gap-2">
   <IconCopyCheck size={20} /> Copy
 </button>
 ```
 
-**Vue and Svelte.** Open [an icon's page](https://icons.pixilui.com/icons?icon=copy-check), choose Vue or Svelte beside the copy button, and save what you get as a component.
+**Vue**
+
+```vue
+<script setup>
+import { IconCopyCheck } from "@pixilui/icons/vue/copy-check";
+</script>
+
+<template>
+  <button class="inline-flex items-center gap-2"><IconCopyCheck :size="20" /> Copy</button>
+</template>
+```
+
+**Svelte**
+
+```svelte
+<script>
+  import IconCopyCheck from "@pixilui/icons/svelte/copy-check";
+</script>
+
+<button class="inline-flex items-center gap-2"><IconCopyCheck size={20} /> Copy</button>
+```
+
+Every icon has its own import path, so your dev server and your build read only the icons you use. There is no single file to import them all from.
+
+**shadcn.** To own the source instead of adding a package:
+
+```bash
+npx shadcn@latest add https://icons.pixilui.com/r/copy-check.json
+```
 
 **Plain HTML.** Open [`svg/copy-check.svg`](./svg/copy-check.svg), copy what's in it and paste it inside your button. The motion is in the file, so there is nothing else to add. In Vue or JSX use the component instead: they drop the styles of a pasted SVG.
 
 **All of them.** [Download the ZIP](https://icons.pixilui.com/pixilui-icons.zip), moving and still.
-
-A package for React, Vue and Svelte is on its way to npm.
 
 ## How an icon moves
 
@@ -266,7 +292,7 @@ The names, meanings and states are in [`icons.json`](./icons.json).
 [`logos/`](./logos) holds 163 logos of the tools AI apps connect to, moving and still. They work the same way:
 
 ```tsx
-import { IconBrandGithub } from "@/components/pixilui/icons/brand-github";
+import { IconBrandGithub } from "@pixilui/icons/react/brand-github";
 ```
 
 A logo takes the text color. Most have their brand's own colors too: put `data-pxi-color` on the element around it.

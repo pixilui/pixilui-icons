@@ -19,6 +19,7 @@ Say which file it is, what someone could do with it, and the smallest steps that
 
 - Icons are shapes and CSS. They hold no script, no links and nothing that loads from the network, and every release is checked for that.
 - The package has no dependencies of its own and runs nothing when it is installed.
+- Skill scanners may warn that the skill names an outside address. It is https://icons.pixilui.com, our own site, where the icon files are.
 
 ## Versions
 

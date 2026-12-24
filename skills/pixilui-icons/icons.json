@@ -200,7 +200,7 @@
   {"id":"cloud-check","title":"Cloud check","component":"IconCloudCheck","group":"Developer","move":"Check presses in, cloud springs","states":[],"aria":[],"working":false,"brand":false,"color":false},
   {"id":"cloud-download","title":"Cloud download","component":"IconCloudDownload","group":"Developer","move":"Cloud lets the arrow go","states":[],"aria":[],"working":false,"brand":false,"color":false},
   {"id":"cloud-upload","title":"Cloud upload","component":"IconCloudUpload","group":"Developer","move":"Arrow springs up, cloud rides it","states":[],"aria":[],"working":false,"brand":false,"color":false},
-  {"id":"deploy","title":"Deploy","component":"IconDeploy","group":"Developer","move":"Crouches, launches, returns","states":[],"aria":[],"working":false,"brand":false,"color":false},
+  {"id":"deploy","title":"Deploy","component":"IconDeploy","group":"Developer","move":"Fires its flame out behind it, and a new one lights","states":[],"aria":[],"working":false,"brand":false,"color":false},
   {"id":"test","title":"Test","component":"IconTest","group":"Developer","move":"Swirls, bubbles rise","states":[],"aria":[],"working":false,"brand":false,"color":false},
   {"id":"logs","title":"Logs","component":"IconLogs","group":"Developer","move":"Old lines roll up, new ones print","states":[],"aria":[],"working":false,"brand":false,"color":false},
   {"id":"build","title":"Build","component":"IconBuild","group":"Developer","move":"Winds up, strikes, sparks","states":[],"aria":[],"working":false,"brand":false,"color":false},

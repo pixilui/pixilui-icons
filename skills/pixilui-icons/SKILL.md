@@ -36,7 +36,7 @@ Use what the project already uses. If `@pixilui/icons` is in package.json, impor
 | React | `npm install @pixilui/icons`, then `import { IconCopyCheck } from "@pixilui/icons/react/copy-check";` |
 | Vue | `npm install @pixilui/icons`, then `import { IconCopyCheck } from "@pixilui/icons/vue/copy-check";` |
 | Svelte | `npm install @pixilui/icons`, then `import IconCopyCheck from "@pixilui/icons/svelte/copy-check";` |
-| shadcn | `npx shadcn@latest add https://icons.pixilui.com/r/<id>.json`, then import from `@/components/pixilui/icons/<id>` |
+| shadcn | `npx shadcn@latest add @pixilui-icons/<id>`, then import from `@/components/pixilui/icons/<id>` |
 | Plain HTML | Put the drawing in `svg/<id>.svg`, from the package or from `https://icons.pixilui.com/pixilui-icons.zip`, inside the button. Never put it in JSX or a `.vue` template: its styles are dropped |
 
 Every icon has its own path. `@pixilui/icons/react` alone doesn't exist, so never write `import { A, B } from "@pixilui/icons/react"`.
